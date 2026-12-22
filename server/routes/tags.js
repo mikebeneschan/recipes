@@ -9,7 +9,7 @@ tagsRouter.get('/', async (req, res) => {
         layout: './layouts/main',
         title: 'Tags',
         data: d,
-        q: 0,
+        q: 0, // necessary?
         desc: "tags"
         });
     } catch(error) {
