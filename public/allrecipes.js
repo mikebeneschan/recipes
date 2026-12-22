@@ -27,8 +27,12 @@ if (urlTags) {
     tup.classList.toggle("get-to-the-top")
     tup.classList.toggle("inactive")
     console.log(tup)
+    tagCall()
 }
-tagCall()
+
+if(tagArray.length===0 && !initialQuery){
+    renderAll()
+}
 
 // event listeners
 tagList.forEach(e => {
@@ -45,7 +49,7 @@ tagList.forEach(e => {
         e.classList.toggle("inactive")
         e.classList.toggle("get-to-the-top");
 
-        const activeQuery = searchInput.value.trim()
+        const activeQuery = searchInput.value.trim() // ???
         if (activeQuery) {
             searchCall(activeQuery)
         } else {
@@ -88,7 +92,7 @@ async function eggHandler (q) {
 // functions
 async function tagCall() {
     // change response to show all recipes if there are no tags selected
-    if(tagArray.length===0 && !initialQuery){
+    if(tagArray.length===0 && !searchInput.value){
         renderAll()
         return
     } else {
