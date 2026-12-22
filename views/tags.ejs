@@ -1,12 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tags</title>
-</head>
-<body>
+<div class="maincont">
     <h1>All Recipes</h1>
     <h2 class="st">Search for a post</h2>
     <form id="searchformBig">
@@ -22,7 +14,7 @@
         <h3 style="margin-right: 10px">Tags:</h3>
         <!-- rows of tags -->
         <div style="display: flex; flex-direction: column;">
-            <div id="possibleTagBox" style="display: flex; flex-direction: row;">
+            <div id="possibleTagBox">
                 <div class="tag-cont">
                     <p class="tag tag-Alcohol inactive">Alcohol</p>
                 </div>
@@ -53,9 +45,6 @@
                 <div class="tag-cont">
                     <p class="tag tag-not-a-recipe inactive">Not a recipe</p>
                 </div>
-
-            </div>
-            <div id="possibleTagBox" style="display: flex; flex-direction: row;">
                 <div class="tag-cont">
                     <p class="tag tag-Pasta inactive">Pasta</p>
                 </div>
@@ -70,17 +59,16 @@
                 </div>
             </div>
         </div>
-        <br>
-        
-        <h2 id="resultCont" class="st" style="display:flex; white-space:pre-wrap; flex-wrap: wrap">Recipes: </h2>
-        <hr>
-        <div id="tagPostCont">
-        <%- include('partials/foundPosts') %>
-        </div>
     </div>
-    <div style="padding-bottom: 4em"></div>
+    <br>
 
-</body>
-<script type="module", src="../allrecipes.js"></script>
-<script type="module", src="../eggs.js"></script>
-</html>
+    <h2 id="resultCont" class="st" style="display:flex; white-space:pre-wrap; flex-wrap: wrap">Recipes: </h2>
+    <hr>
+    <div id="tagPostCont">
+        <%- include('partials/foundPosts') %>
+    </div>
+</div>
+<div style="padding-bottom: 4em"></div>
+
+<script type="module" src="/allrecipes.js"></script>
+<script type="module" src="/eggs.js"></script>
