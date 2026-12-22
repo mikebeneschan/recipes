@@ -70,17 +70,15 @@
                 </div>
             </div>
         </div>
+        <br>
+        
+        <h2 id="resultCont" class="st" style="display:flex; white-space:pre-wrap; flex-wrap: wrap">Recipes: </h2>
+        <hr>
+        <div id="tagPostCont">
+        <%- include('partials/foundPosts') %>
+        </div>
     </div>
-
-    <br>
-    
-    <h2 id="resultCont" class="st" style="display:flex; white-space:pre-wrap">Recipes: </h2>
-    <hr>
-
-    <div id="tagPostCont">
-    <%- include('partials/foundPosts') %>
-    </div>
-
+    <div style="padding-bottom: 4em"></div>
 
 </body>
 <script type="module", src="../allrecipes.js"></script>
