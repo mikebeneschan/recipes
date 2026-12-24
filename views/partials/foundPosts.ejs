@@ -8,9 +8,9 @@
 
 <% data.forEach(function(post){ %>
         <div class="cont">
-            <a class="recipe-card-link" href="/recipes/<%= post.slug %>">
                <li id="found-post">
                     <div>
+                        <a class="recipe-card-link" href="/recipes/<%= post.slug %>"></a>
                         <a class="post-title" style=" font-size: 28px; line-height: 26px;" href="/recipes/<%= post.slug %>"><%=post.title%></a>
                         <% if(post.subtitle){ %>
                         <p class="st" style="font-size: 18px"><%=post.subtitle%></p>
